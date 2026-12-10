@@ -33,13 +33,13 @@ QuizBattle permet à un groupe d'amis dans la même pièce de s'affronter sur de
 | Couche | Technologie |
 |--------|-------------|
 | Framework | React Native CLI — TypeScript strict |
-| Navigation | React Navigation v6 (Stack + Bottom Tabs) |
+| Navigation | React Navigation 7 (Stack + Bottom Tabs) |
 | State | Zustand (stores séparés par domaine) |
 | Stockage local | react-native-mmkv (synchrone, rapide) |
 | Stockage cloud | Supabase (PostgreSQL + Auth anonyme) |
 | IA | Groq API — modèle `llama-3.3-70b-versatile` |
 | Bluetooth | react-native-ble-plx (GATT BLE) |
-| Animations | react-native-reanimated v3 + react-native-gesture-handler |
+| Animations | react-native-reanimated 4 + react-native-gesture-handler |
 | Icônes | react-native-vector-icons (MaterialCommunityIcons) |
 | HTTP | axios + axios-retry (timeout 15s, 2 retries) |
 | SVG | react-native-svg (TimerRing animé) |
